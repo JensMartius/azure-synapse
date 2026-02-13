@@ -1,0 +1,32 @@
+Prompt:
+Please create a trerraform script for azure subscription 6f81ef09-202c-4e6b-9f7c-1fff436c0fbf which 
+- creates a resourcegroup  015124-synapse-gwc-dev-rg
+- creates synapse workspace including a sql pool, based on datalake gen2 storage account 
+
+The code should be written in actual folder.
+
+Result: 
+I have created the Terraform scripts to set up the Azure Synapse environment as requested. The configuration is valid and organized into modular files.
+
+Created Files
+providers.tf
+: Configures the Azure RM provider with your subscription ID (6f81ef09-202c-4e6b-9f7c-1fff436c0fbf).
+variables.tf
+: Defines configurable parameters like resource names and location (germanywestcentral).
+main.tf
+: Contains the resource definitions:
+Resource Group: 015124-synapse-gwc-dev-rg
+Storage Account: Data Lake Gen2 (with is_hns_enabled = true)
+Storage Container: Required for Synapse workspace backend.
+Synapse Workspace: Configured with the Data Lake backend.
+Synapse SQL Pool: Initialized with SKU DW100c.
+outputs.tf
+: Provides the Synapse workspace URLs and resource IDs upon successful deployment.
+How to use
+The environment has already been initialized and validated. You can proceed with:
+
+Plan: terraform plan to see the resources that will be created.
+Apply: terraform apply to deploy the infrastructure.
+Note: I have used a placeholder password for the SQL administrator in 
+main.tf
+ (P@ssw0rd1234!). For production environments, it is highly recommended to use a more secure method like Azure Key Vault or environment variables.

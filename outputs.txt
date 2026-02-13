@@ -1,0 +1,9 @@
+resource_group_id = "/subscriptions/6f81ef09-202c-4e6b-9f7c-1fff436c0fbf/resourceGroups/015124-synapse-gwc-dev-rg"
+storage_account_id = "/subscriptions/6f81ef09-202c-4e6b-9f7c-1fff436c0fbf/resourceGroups/015124-synapse-gwc-dev-rg/providers/Microsoft.Storage/storageAccounts/stsynapsegwcdev01"
+synapse_workspace_url = tomap({
+  "dev" = "https://syn-gwc-dev-01.dev.azuresynapse.net"
+  "sql" = "syn-gwc-dev-01.sql.azuresynapse.net"
+  "sqlOnDemand" = "syn-gwc-dev-01-ondemand.sql.azuresynapse.net"
+  "web" = "https://web.azuresynapse.net?workspace=%2fsubscriptions%2f6f81ef09-202c-4e6b-9f7c-1fff436c0fbf%2fresourceGroups%2f015124-synapse-gwc-dev-rg%2fproviders%2fMicrosoft.Synapse%2fworkspaces%2fsyn-gwc-dev-01"
+})
+
